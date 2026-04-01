@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Simple Frontend App</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+        }
+        header {
+            background-color: #4CAF50;
+            color: white;
+            padding: 20px 0;
+        }
+        main {
+            margin: 50px 0;
+        }
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+        footer {
+            background-color: #333;
+            color: white;
+            padding: 10px 0;
+            position: fixed;
+            width: 100%;
+            bottom: 0;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Welcome to My Simple App</h1>
+    </header>
+
+    <main>
+        <p id="message">Hello, visitor!</p>
+        <button onclick="showMessage()">Click Me</button>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 My Simple App</p>
+    </footer>
+
+    <script>
+        function showMessage() {
+            document.getElementById('message').textContent = "You clicked the button! 🎉";
+        }
+    </script>
+</body>
+</html>
